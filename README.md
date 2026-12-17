@@ -27,6 +27,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 PROGRAM
 
 OUTPUT
+![Uploading image.png…]()
 
 RESULT
 Thus the program for creating different shapes using HTML5 Canvas graphics is successfully executed.
