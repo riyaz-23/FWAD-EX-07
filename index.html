@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EX-07 JavaScript Drawing Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>HTML5 Canvas Drawing Application</h1>
+        <p class="subtitle">Pre-built shapes rendered using JavaScript &amp; the Canvas 2D API</p>
+        
+        <div class="canvas-wrapper">
+            <canvas id="drawingCanvas" width="700" height="450">
+                Your browser does not support the HTML5 Canvas tag.
+            </canvas>
+        </div>
+
+        <div class="controls">
+            <button id="drawFaceBtn" onclick="drawAllShapes()">Redraw All Shapes</button>
+            <button id="clearBtn" onclick="clearCanvas()">Clear Canvas</button>
+        </div>
+        <p class="hint">Tip: You can also click and drag on the canvas to draw freehand!</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
